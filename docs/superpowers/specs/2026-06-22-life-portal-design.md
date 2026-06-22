@@ -28,7 +28,7 @@ A personal, local-first, offline-capable life-management web app: capture and or
 ## 2. Tech Stack
 
 - **React + Vite + TypeScript** — current stable React from the Vite `react-ts` template (do not hard-pin a major version).
-- **react-router-dom v6** with **`HashRouter`** (required for GitHub Pages deep-link compatibility).
+- **react-router-dom** (v7, used via its v6-compatible API — `HashRouter`, `Routes`, `Route`, `NavLink`, `Outlet`, `Link`, `Navigate`) required for GitHub Pages deep-link compatibility.
 - **CSS Modules** — one `.module.css` per component; no UI framework, no Tailwind.
 - **vite-plugin-pwa** with `registerType: 'prompt'` and a generated service worker (no custom SW code).
 - **date-fns** — date arithmetic, parsing, formatting.
