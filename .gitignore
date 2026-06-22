@@ -28,3 +28,6 @@ dist-ssr
 .env.*
 !.env.example
 coverage/
+
+# Session-only scratch (briefs, reports, review packages)
+.sdd-workspace/
